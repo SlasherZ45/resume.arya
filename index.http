@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .resume {
+            max-width: 800px;
+            background: #ffffff;
+            margin: auto;
+            padding: 30px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        h2 {
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 5px;
+            color: #2c3e50;
+            margin-top: 30px;
+        }
+
+        .contact {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-top: 15px;
+        }
+
+        .item {
+            margin-bottom: 15px;
+        }
+
+        .item h3 {
+            margin: 0;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .item span {
+            font-size: 13px;
+            color: #777;
+        }
+
+        ul {
+            margin: 5px 0 0 20px;
+        }
+
+        li {
+            margin-bottom: 5px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #2c3e50;
+            color: #fff;
+            padding: 5px 10px;
+            margin: 5px 5px 0 0;
+            border-radius: 3px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .resume {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="resume">
+    <h1>ARYA</h1>
+    <p class="contact">
+        Email: choudhariarya@gmail.com | Phone: 8779294112 | navi mumbai, india
+    </p>
+
+    <div class="section">
+        <h2>Summary</h2>
+        <p>
+            a proffetional footballer played in various clubs . i was football national team under 18.
+        
+        </p>
+    <div class="section">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>defender</span>
+            <span>leader</span>
+            <span>left back</span>
+            <span>concistant</span>
+            <span>long passes</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+
